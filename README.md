@@ -10,6 +10,7 @@ This macro converts tiled data from Imspector to the bottom right to left tile f
 
 Important: the macro assumes the tile set is square: 2x2, 3x3, 4x4 etc...
 
+In addition, before using this plugin, convert data to unsigned 16 bit: https://github.com/UU-cellbiology/Signed16bit_to_Unsigned16bit
 
 
 Written by Ernest van der Wee
